@@ -1,8 +1,8 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
+  "versionCode": 2,
+  "versionName": "1.1",
   "force": false,
   "blockedDevices": ["CE357455E22A"],
-  "notes": "诛仙小助手 v1.0 正式版发布：\n1. 支持 3000 环、自动抓鬼、诛仙塔/官方助手、分图挂机、每日悬赏、吃大千叶、吃至尊千叶、第二大陆进阶、人物飞升、次元任务、宝石合成、单人副本\n2. 常驻 3x 倍速守护、断线自动重登、极速拒弹窗、最高优先级储备喝药守护\n3. 支持无障碍极速通道 / 混合通道 / Root 通道",
-  "apkUrl": "https://gitee.com/qiujin-meng/zhuxian-update/releases/download/v1.0/zhuxian-v1.0.apk"
+  "notes": "诛仙小助手 v1.1 更新日志：\n1. 新增「分辨率与触控灵敏度设置」，支持非 16:9 屏防黑边自适应、点击按压防吞点调节及坐标微调\n2. 合并「第二大陆进阶」与「人物飞升(每日)」为统一一条龙模式\n3. 修复次元任务 300 环、背包宝石合成（新增逐级连合）、单人副本防误点任务栏及关卡进度显示\n4. 优化每日悬赏轮数显示与慢机加载体验\n5. 新增「一键上传日志给作者」与新版高对比新手使用说明\n6. 内置源码级防改包正式签名自校验，兼容性更稳",
+  "apkUrl": "https://gitee.com/qiujin-meng/zhuxian-update/releases/download/v1.1/zhuxian-v1.1.apk"
 }
