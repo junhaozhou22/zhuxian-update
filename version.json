@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 3,
+  "versionName": "1.2",
   "force": false,
   "blockedDevices": ["CE357455E22A"],
-  "notes": "诛仙小助手 v1.1 更新日志：\n1. 新增「分辨率与触控灵敏度设置」，支持非 16:9 屏防黑边自适应、点击按压防吞点调节及坐标微调\n2. 合并「第二大陆进阶」与「人物飞升(每日)」为统一一条龙模式\n3. 修复次元任务 300 环、背包宝石合成（新增逐级连合）、单人副本防误点任务栏及关卡进度显示\n4. 优化每日悬赏轮数显示与慢机加载体验\n5. 新增「一键上传日志给作者」与新版高对比新手使用说明\n6. 内置源码级防改包正式签名自校验，兼容性更稳",
-  "apkUrl": "https://gitee.com/qiujin-meng/zhuxian-update/releases/download/v1.1/zhuxian-v1.1.apk"
+  "notes": "诛仙小助手 v1.2 更新日志：\n1. 修复放弃任务二次确认弹窗误点正文导致卡顿的问题\n2. 新增全自动黑边识别与触控坐标自动修正，全面屏/刘海/虚拟栏无需手动微调\n3. 开屏自动分辨率引导与安心检测提示，配合点击灵敏度一键调节（极速/标准/稳健）\n4. 方案页全面重构：砍掉杂乱按钮堆砌，改为清爽单行添加栏 + 分组选择弹窗\n5. 统一弹窗蓝白清爽配色，整体界面更简洁耐看\n6. 支持静默上线状态记录，便于作者更及时响应排查问题",
+  "apkUrl": "https://gitee.com/qiujin-meng/zhuxian-update/releases/download/v1.2/zhuxian-v1.2.apk"
 }
