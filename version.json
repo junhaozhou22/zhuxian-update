@@ -1,12 +1,12 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
+  "versionCode": 5,
+  "versionName": "1.4",
   "force": false,
   "blockedDevices": [
     "CE357455E22A"
   ],
-  "notes": "诛仙小助手 v1.3 更新日志：\n1. 每日悬赏开局秒清活动弹窗与红叉，并强制先开 3 倍速再开悬赏\n2. 修复储备守护偶发打不开人物面板死循环的问题\n3. 战报页新增全模式「挂机大事记」（记录开启/结束时间、历时与战果，通宵不丢）\n4. 全新「诛仙仙剑·智能灵环」App 图标，更清爽耐看\n5. 放开未激活自由浏览全部界面，点击启动时再弹出蓝白激活框，新增「一键复制QQ号」\n6. 优化在线更新下载目录与校验，彻底防「解析软件包失败」；上传日志自动关联客户名",
-  "apkUrl": "https://gitee.com/qiujin-meng/zhuxian-update/releases/download/v1.3/zhuxian-v1.3.apk",
+  "notes": "诛仙小助手 v1.4 更新日志：\n1. 彻底修复每日悬赏因关弹窗误触地板停住被误判「打不过」退出悬赏的问题，15 秒快速自动重传续挂\n2. 宝石合成新增「起始材料」选择与实时材料预算提示（按官方 3 合 1 表精确计算，附仙帝觉醒石参考）\n3. 包含 v1.3 全部升级：悬赏开局秒清弹窗+必开 3 倍速、全模式挂机大事记、新图标、自由浏览与一键复制QQ号",
+  "apkUrl": "https://gitee.com/qiujin-meng/zhuxian-update/releases/download/v1.4/zhuxian-v1.4.apk",
   "deviceNames": {
     "2F577B65EF8B": "从容",
     "6B244DEF9B21": "二号模拟器",
