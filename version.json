@@ -1,12 +1,12 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "force": false,
   "blockedDevices": [
     "CE357455E22A"
   ],
-  "notes": "诛仙小助手 v1.7 更新日志：\n1. 修复每日悬赏打开「诛仙会员功能」后误判关窗的问题，悬赏稳定秒进\n2. 彻底修复 Android 11+ 真机/云手机误判「游戏不在前台」反复拉起游戏的异常\n3. 修复宝石副本「金銮殿」误判战败、龙椅后卡位与点不到第1关小狐狸的问题\n4. 重写背包宝石合成：按 3×3 规律数学行差秒锁目标宝石，修复材料比识别导致不合成的问题\n5. 优化次元任务（进度固定 /300、按钮显示具体次元名）与单人副本对话提速\n6. 新增每日早 08:00 自动重置（诛仙塔 1000 次及限次副本达标提醒）、OCR 降采样防低配云手机超时与云端秒级校验",
-  "apkUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/download/v1.7/zhuxian-v1.7.apk",
+  "notes": "诛仙小助手 v1.8 更新日志：\n1. 修复背包宝石合成：改用通用一维转二维网格换算，彻底解决顶部元素石偏移与下滑次数不足导致找不到对应宝石的问题\n2. 修复单人副本自动退队：支持轮询确认弹窗与对称点击右侧「确定」，彻底解决退不出队伍反被点「取消」的死循环\n3. 升级单人副本（宝石/宠物/秘籍/大闹天宫）寻路：新增实时避怪空地选点、多方向循环巡逻与关卡号核对，防误点其他关与撞墙卡死\n4. 优化上线日志显示文案与发卡端客户名全自动云端同步",
+  "apkUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/download/v1.8/zhuxian-v1.8.apk",
   "deviceNames": {
     "F7E385D45DA8": "LC",
     "2F577B65EF8B": "从容",
@@ -14,5 +14,5 @@
     "BFD3023217E8": "余生劫",
     "CE357455E22A": "时差"
   },
-  "fallbackUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/tag/v1.7"
+  "fallbackUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/tag/v1.8"
 }
