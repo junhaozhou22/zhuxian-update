@@ -1,12 +1,12 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "force": false,
   "blockedDevices": [
     "CE357455E22A"
   ],
-  "notes": "诛仙小助手 v1.8 更新日志：\n1. 修复背包宝石合成：改用通用一维转二维网格换算，彻底解决顶部元素石偏移与下滑次数不足导致找不到对应宝石的问题\n2. 修复单人副本自动退队：支持轮询确认弹窗与对称点击右侧「确定」，彻底解决退不出队伍反被点「取消」的死循环\n3. 升级单人副本（宝石/宠物/秘籍/大闹天宫）寻路：新增实时避怪空地选点、多方向循环巡逻与关卡号核对，防误点其他关与撞墙卡死\n4. 优化上线日志显示文案与发卡端客户名全自动云端同步",
-  "apkUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/download/v1.8/zhuxian-v1.8.apk",
+  "notes": "1. 优化每日悬赏挂机稳定性与打完自动换图\n2. 新增宝石副本打完自动吃重置卷继续刷\n3. 优化宝石合成、单人副本寻路与误弹窗口自动收起\n4. 悬浮快捷菜单升级为分页模式，补齐全部玩法",
+  "apkUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/download/v1.9/zhuxian-v1.9.apk",
   "deviceNames": {
     "F7E385D45DA8": "LC",
     "2F577B65EF8B": "从容",
@@ -14,5 +14,5 @@
     "BFD3023217E8": "余生劫",
     "CE357455E22A": "时差"
   },
-  "fallbackUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/tag/v1.8"
+  "fallbackUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/tag/v1.9"
 }
