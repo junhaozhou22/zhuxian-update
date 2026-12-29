@@ -1,12 +1,12 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "force": false,
   "blockedDevices": [
     "CE357455E22A"
   ],
-  "notes": "诛仙小助手 v1.4 更新日志：\n1. 彻底修复每日悬赏因关弹窗误触地板停住被误判「打不过」退出悬赏的问题，15 秒快速自动重传续挂\n2. 宝石合成新增「起始材料」选择与实时材料预算提示（按官方 3 合 1 表精确计算，附仙帝觉醒石参考）\n3. 包含 v1.3 全部升级：悬赏开局秒清弹窗+必开 3 倍速、全模式挂机大事记、新图标、自由浏览与一键复制QQ号",
-  "apkUrl": "https://gitee.com/qiujin-meng/zhuxian-update/releases/download/v1.4/zhuxian-v1.4.apk",
+  "notes": "诛仙小助手 v1.5 更新日志：\n1. 彻底修复每日悬赏在战斗中或底部栏偏移时误点「技能」卡循环的问题\n2. 新增本号「诛仙会员功能」坐标自学习缓存 + 极短暗雷间隔轻点空地抢空档开面板机制\n3. 包含 v1.4 全部升级：每日悬赏防误触判打不过、宝石合成材料预算提示、全模式挂机大事记、新图标与自由浏览",
+  "apkUrl": "https://gitee.com/qiujin-meng/zhuxian-update/releases/download/v1.5/zhuxian-v1.5.apk",
   "deviceNames": {
     "2F577B65EF8B": "从容",
     "6B244DEF9B21": "二号模拟器",
