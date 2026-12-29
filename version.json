@@ -1,18 +1,18 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 8,
+  "versionName": "1.7",
   "force": false,
   "blockedDevices": [
     "6B244DEF9B21",
     "CE357455E22A"
   ],
-  "notes": "诛仙小助手 v1.5 更新日志：\n1. 彻底修复每日悬赏在战斗中或底部栏偏移时误点「技能」卡循环的问题\n2. 新增本号「诛仙会员功能」坐标自学习缓存 + 极短暗雷间隔轻点空地抢空档开面板机制\n3. 包含 v1.4 全部升级：每日悬赏防误触判打不过、宝石合成材料预算提示、全模式挂机大事记、新图标与自由浏览",
-  "apkUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/download/v1.5/zhuxian-v1.5.apk",
+  "notes": "诛仙小助手 v1.7 更新日志：\n1. 修复每日悬赏打开「诛仙会员功能」后误判关窗的问题，悬赏稳定秒进\n2. 彻底修复 Android 11+ 真机/云手机误判「游戏不在前台」反复拉起游戏的异常\n3. 修复宝石副本「金銮殿」误判战败、龙椅后卡位与点不到第1关小狐狸的问题\n4. 重写背包宝石合成：按 3×3 规律数学行差秒锁目标宝石，修复材料比识别导致不合成的问题\n5. 优化次元任务（进度固定 /300、按钮显示具体次元名）与单人副本对话提速\n6. 新增每日早 08:00 自动重置（诛仙塔 1000 次及限次副本达标提醒）、OCR 降采样防低配云手机超时与云端秒级校验",
+  "apkUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/download/v1.7/zhuxian-v1.7.apk",
   "deviceNames": {
     "2F577B65EF8B": "从容",
     "6B244DEF9B21": "二号模拟器",
     "BFD3023217E8": "余生劫",
     "CE357455E22A": "时差"
   },
-  "fallbackUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/tag/v1.5"
+  "fallbackUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/tag/v1.7"
 }
