@@ -6,11 +6,12 @@
     "CE357455E22A"
   ],
   "notes": "诛仙小助手 v1.5 更新日志：\n1. 彻底修复每日悬赏在战斗中或底部栏偏移时误点「技能」卡循环的问题\n2. 新增本号「诛仙会员功能」坐标自学习缓存 + 极短暗雷间隔轻点空地抢空档开面板机制\n3. 包含 v1.4 全部升级：每日悬赏防误触判打不过、宝石合成材料预算提示、全模式挂机大事记、新图标与自由浏览",
-  "apkUrl": "https://gitee.com/qiujin-meng/zhuxian-update/releases/download/v1.5/zhuxian-v1.5.apk",
+  "apkUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/download/v1.5/zhuxian-v1.5.apk",
   "deviceNames": {
     "2F577B65EF8B": "从容",
     "6B244DEF9B21": "二号模拟器",
     "BFD3023217E8": "余生劫",
     "CE357455E22A": "时差"
-  }
+  },
+  "fallbackUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/tag/v1.5"
 }
