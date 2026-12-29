@@ -1,12 +1,12 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
+  "versionCode": 12,
+  "versionName": "2.1",
   "force": false,
   "blockedDevices": [
     "CE357455E22A"
   ],
-  "notes": "1. 优化每日悬赏退战抢开面板与自动换图体验\n2. 优化宝石合成识别与滑动定位速度\n3. 优化宝石副本、宠物副本寻路与通关节奏\n4. 悬浮菜单完善分页展示，挂机中支持定时检测更新",
-  "apkUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/download/v2.0/zhuxian-v2.0.apk",
+  "notes": "1. 全新升级极速识别引擎，找怪识字更快更准\n2. 宝石副本支持开打前先吃重置卷，战报精准显示轮数与用卷数\n3. 修复宠物副本寻路、火影次元接任务与连点秒关对话问题\n4. 精简界面自定义数量设置，打开软件零弹窗更清爽",
+  "apkUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/download/v2.1/zhuxian-v2.1.apk",
   "deviceNames": {
     "F7E385D45DA8": "LC",
     "2F577B65EF8B": "从容",
@@ -14,5 +14,5 @@
     "BFD3023217E8": "余生劫",
     "CE357455E22A": "时差"
   },
-  "fallbackUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/tag/v2.0"
+  "fallbackUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/tag/v2.1"
 }
