@@ -8,8 +8,8 @@
   "notes": "1. 全新升级极速识别引擎，找怪识字更快更准\n2. 宝石副本支持开打前先吃重置卷，战报精准显示轮数与用卷数\n3. 修复宠物副本寻路、火影次元接任务与连点秒关对话问题\n4. 精简界面自定义数量设置，打开软件零弹窗更清爽",
   "apkUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/download/v2.1/zhuxian-v2.1.apk",
   "deviceNames": {
+    "00BE4A0C03AA": "命里孤星照",
     "6B969DC886C2": "小太子奶",
-    "C77C9323D03D": "小太子奶",
     "D056F9C98B17": "哈爷",
     "F7E385D45DA8": "LC",
     "2F577B65EF8B": "从容",
