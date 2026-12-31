@@ -1,12 +1,12 @@
 {
-  "versionCode": 15,
-  "versionName": "2.3.1",
+  "versionCode": 16,
+  "versionName": "2.3.2",
   "force": false,
   "blockedDevices": [
     "CE357455E22A"
   ],
-  "notes": "1. 新增春节闯关、整点自在天和斗笠强化石钥匙，可设置开钥匙次数。\n2. 悬浮菜单增加暂停和继续，优化至尊千叶速度，限次任务改为零点刷新。\n3. 适配新版官方助手、自动挂机与快捷传送，修复诛仙塔进度和个人副本重复对话问题。\n4. 实测五张地图，补全两排峨眉的怪物分布与专属掉落查询。",
-  "apkUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/download/v2.3.1/zhuxian-v2.3.1.apk",
+  "notes": "1. 首页和悬浮设置新增自在天独立入口，可分别设置提前出发和整点后寻找时长。\n2. 修复春节、斗笠钥匙参数看不清的问题，点击被挡住的使者前收起任务栏。\n3. 次元优先按名单寻路，优化至尊千叶使用和库存读取。\n4. 修复宠物副本换行选项、退队确认和第十关识别，移除人物飞升挑战，保留装备进阶及宝石飞升。",
+  "apkUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/download/v2.3.2/zhuxian-v2.3.2.apk",
   "deviceNames": {
     "00BE4A0C03AA": "命里孤星照",
     "6B969DC886C2": "小太子奶",
@@ -17,5 +17,5 @@
     "BFD3023217E8": "余生劫",
     "CE357455E22A": "时差"
   },
-  "fallbackUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/tag/v2.3.1"
+  "fallbackUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/tag/v2.3.2"
 }
