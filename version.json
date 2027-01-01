@@ -1,12 +1,12 @@
 {
-  "versionCode": 20,
-  "versionName": "2.3.13",
+  "versionCode": 21,
+  "versionName": "2.3.14",
   "force": false,
   "blockedDevices": [
     "CE357455E22A"
   ],
-  "notes": "1. 修复秘籍副本第三关误选守卫的问题，优化宠物副本换行选项识别。\n2. 优化次元任务寻路、限次切换和悬赏退战后的选图判断。\n3. 改进斗笠钥匙翻页、连续抽取和剩余数量核对，优化至尊千叶使用。",
-  "apkUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/download/v2.3.13/zhuxian-v2.3.13.apk",
+  "notes": "1. 修复至尊千叶在宠物 1 级时可能因无法确认等级而停止的问题。\n2. 修复三千环快捷传送找不到目的地时红叉点偏的问题，关闭后重新检查面板。",
+  "apkUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/download/v2.3.14/zhuxian-v2.3.14.apk",
   "deviceNames": {
     "00BE4A0C03AA": "命里孤星照",
     "6B969DC886C2": "小太子奶",
@@ -17,5 +17,5 @@
     "BFD3023217E8": "余生劫",
     "CE357455E22A": "时差"
   },
-  "fallbackUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/tag/v2.3.13"
+  "fallbackUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/tag/v2.3.14"
 }
