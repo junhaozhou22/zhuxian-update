@@ -1,13 +1,12 @@
 {
-  "versionCode": 21,
-  "versionName": "2.3.14",
+  "versionCode": 30,
+  "versionName": "3.0",
   "force": false,
   "blockedDevices": [
-    "6B244DEF9B21",
     "CE357455E22A"
   ],
-  "notes": "1. 修复至尊千叶在宠物 1 级时可能因无法确认等级而停止的问题。\n2. 修复三千环快捷传送找不到目的地时红叉点偏的问题，关闭后重新检查面板。",
-  "apkUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/download/v2.3.14/zhuxian-v2.3.14.apk",
+  "notes": "1. 新增 30 分钟免费体验与云端自动发卡密激活，老版本激活码继续无损通用。\n2. 全面优化吃至尊千叶连点稳定性、每日悬赏与诛仙塔效率，强化长挂自愈防意外停机。\n3. 系统页新增低配云手机省内存模式、异常重开自动续跑与一键环境体检。",
+  "apkUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/download/v3.0/zhuxian-v3.0.apk",
   "deviceNames": {
     "00BE4A0C03AA": "命里孤星照",
     "6B969DC886C2": "小太子奶",
@@ -18,5 +17,5 @@
     "BFD3023217E8": "余生劫",
     "CE357455E22A": "时差"
   },
-  "fallbackUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/tag/v2.3.14"
+  "fallbackUrl": "https://github.com/junhaozhou22/zhuxian-update/releases/tag/v3.0"
 }
